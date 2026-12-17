@@ -1,6 +1,6 @@
 cask "fb" do
-  version "0.1.15"
-  sha256 "2d3d6e0cc327af49c12debe5b34c24974ef9b938c75ff9f7bc9014bc10cbef45"
+  version "0.1.16"
+  sha256 "75c2743231d7665351801ef5a091cc10414bb4fcd1cc4f0ab4a8d9eec42149dd"
 
   url "https://github.com/xoba/fb/releases/download/mac-v#{version}/fb-#{version}-arm64-notarized.zip"
   name "fb"
